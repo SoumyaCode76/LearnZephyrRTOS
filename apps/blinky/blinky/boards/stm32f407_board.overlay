@@ -1,0 +1,16 @@
+/ {
+    leds: leds {
+        compatible = "gpio-leds";
+
+        ext_leds: led_ext {
+            gpios = <&gpiod 12 GPIO_ACTIVE_LOW>,<&gpiod 13 GPIO_ACTIVE_LOW>,<&gpiod 14 GPIO_ACTIVE_LOW>,<&gpiod 15 GPIO_ACTIVE_LOW>;
+            label = "External LEDs";
+        };
+    };
+};
+
+/ {
+    aliases {
+        user-leds = &ext_leds;
+    };
+};

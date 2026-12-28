@@ -1,0 +1,115 @@
+/dts-v1/;
+#include <st/f4/stm32f407.dtsi>
+#include <zephyr/dt-bindings/input/input-event-codes.h>
+#include <zephyr/dt-bindings/pwm/pwm.h>
+#include "my_custom_board-pinctrl.dtsi"
+
+/ {
+	model = "SB Custom STM32F407 Board";
+	compatible = "sb,my_custom_board";
+
+	chosen {
+		zephyr,console = &usart1;
+		zephyr,shell-uart = &usart1;
+		zephyr,sram = &sram0;
+		zephyr,flash = &flash0;
+	};
+
+	aliases {
+		led0 = &led0;
+		led1 = &led1;
+		sw0 = &button0;
+		sw1 = &button1;
+		pwm-0 = &pwm3;
+		adc0 = &adc1;
+	};
+
+	leds {
+		compatible = "gpio-leds";
+
+		led0: led_0 {
+			gpios = <&gpioc 13 GPIO_ACTIVE_LOW>;
+			label = "User LED 0";
+		};
+
+		led1: led_1 {
+			gpios = <&gpioc 14 GPIO_ACTIVE_LOW>;
+			label = "User LED 1";
+		};
+	};
+
+	buttons {
+		compatible = "gpio-keys";
+
+		button0: button_0 {
+			gpios = <&gpioa 1 (GPIO_PULL_UP | GPIO_ACTIVE_LOW)>;
+			label = "User Button 0";
+			zephyr,code = <INPUT_KEY_0>;
+		};
+
+		button1: button_1 {
+			gpios = <&gpioa 2 (GPIO_PULL_UP | GPIO_ACTIVE_LOW)>;
+			label = "User Button 1";
+			zephyr,code = <INPUT_KEY_1>;
+		};
+	};
+};
+
+/* Enable GPIO ports used above */
+&gpioa {
+	status = "okay";
+};
+
+&gpiob {
+	status = "okay";
+};
+
+&gpioc {
+	status = "okay";
+};
+
+/* 1 UART */
+&usart1 {
+	pinctrl-0 = <&usart1_tx_pa9 &usart1_rx_pa10>;
+	pinctrl-names = "default";
+	current-speed = <115200>;
+	status = "okay";
+};
+
+/* 1 Timer (TIM3): PWM sub-node + pins for OC/IC channels */
+&timers3 {
+	st,prescaler = <100>;
+	pinctrl-0 = <&tim3_ch2_pb5 &tim3_ch3_pc8>;
+	pinctrl-names = "default";
+	status = "okay";
+
+	pwm3: pwm {
+		pinctrl-0 = <&tim3_ch1_pb4>;
+		pinctrl-names = "default";
+		status = "okay";
+	};
+};
+
+/* 1 SPI */
+&spi1 {
+	pinctrl-0 = <&spi1_sck_pa5 &spi1_miso_pa6 &spi1_mosi_pa7>;
+	pinctrl-names = "default";
+	status = "okay";
+};
+
+/* 1 I2C */
+&i2c1 {
+	pinctrl-0 = <&i2c1_scl_pb6 &i2c1_sda_pb7>;
+	pinctrl-names = "default";
+	clock-frequency = <I2C_BITRATE_FAST>;
+	status = "okay";
+};
+
+/* 1 ADC */
+&adc1 {
+	pinctrl-0 = <&adc1_in0_pa0>;
+	pinctrl-names = "default";
+	st,adc-clock-source = "SYNC";
+	st,adc-prescaler = <4>;
+	status = "okay";
+};

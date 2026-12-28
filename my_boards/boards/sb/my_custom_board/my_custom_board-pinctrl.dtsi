@@ -1,0 +1,56 @@
+#include <zephyr/dt-bindings/pinctrl/stm32-pinctrl.h>
+
+&pinctrl {
+	/* UART1: PA9 (TX), PA10 (RX) - AF7 */
+	usart1_tx_pa9: usart1_tx_pa9 {
+		pinmux = <STM32_PINMUX('A', 9, AF7)>;
+	};
+
+	usart1_rx_pa10: usart1_rx_pa10 {
+		pinmux = <STM32_PINMUX('A', 10, AF7)>;
+		bias-pull-up;
+	};
+
+	/* SPI1: PA5 (SCK), PA6 (MISO), PA7 (MOSI) - AF5 */
+	spi1_sck_pa5: spi1_sck_pa5 {
+		pinmux = <STM32_PINMUX('A', 5, AF5)>;
+	};
+
+	spi1_miso_pa6: spi1_miso_pa6 {
+		pinmux = <STM32_PINMUX('A', 6, AF5)>;
+	};
+
+	spi1_mosi_pa7: spi1_mosi_pa7 {
+		pinmux = <STM32_PINMUX('A', 7, AF5)>;
+	};
+
+	/* I2C1: PB6 (SCL), PB7 (SDA) - AF4, open-drain */
+	i2c1_scl_pb6: i2c1_scl_pb6 {
+		pinmux = <STM32_PINMUX('B', 6, AF4)>;
+		drive-open-drain;
+	};
+
+	i2c1_sda_pb7: i2c1_sda_pb7 {
+		pinmux = <STM32_PINMUX('B', 7, AF4)>;
+		drive-open-drain;
+	};
+
+	/* TIM3 channels - AF2: PB4 (CH1 PWM), PB5 (CH2 OC), PC8 (CH3 IC) */
+	tim3_ch1_pb4: tim3_ch1_pb4 {
+		pinmux = <STM32_PINMUX('B', 4, AF2)>;
+	};
+
+	tim3_ch2_pb5: tim3_ch2_pb5 {
+		pinmux = <STM32_PINMUX('B', 5, AF2)>;
+	};
+
+	tim3_ch3_pc8: tim3_ch3_pc8 {
+		pinmux = <STM32_PINMUX('C', 8, AF2)>;
+		bias-pull-down;
+	};
+
+	/* ADC1: PA0 (IN0) - ANALOG */
+	adc1_in0_pa0: adc1_in0_pa0 {
+		pinmux = <STM32_PINMUX('A', 0, ANALOG)>;
+	};
+};

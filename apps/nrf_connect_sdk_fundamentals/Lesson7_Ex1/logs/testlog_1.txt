@@ -1,0 +1,173 @@
+*** Booting Zephyr OS build 4.5.99 ***
+[00:00:00.000,000] [0m<dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[0m
+[00:00:00.000,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[0m
+[00:00:00.000,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[0m
+[00:00:00.760,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[0m
+[00:00:00.760,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[0m
+[00:00:01.010,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[0m
+[00:00:01.010,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[0m
+[00:00:01.510,000] [0m<dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[0m
+[00:00:01.510,000] [0m<dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[0m
+[00:00:01.520,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[0m
+[00:00:01.520,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[0m
+[00:00:02.020,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[0m
+[00:00:02.020,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[0m
+[00:00:02.280,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[0m
+[00:00:02.280,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[0m
+[00:00:03.020,000] [0m<dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[0m
+[00:00:03.020,000] [0m<dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[0m
+[00:00:03.030,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[0m
+[00:00:03.030,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[0m
+[00:00:03.040,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[0m
+[00:00:03.040,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[0m
+[00:00:03.800,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[0m
+[00:00:03.800,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[0m
+[00:00:04.040,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[0m
+[00:00:04.040,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[0m
+[00:00:04.530,000] [0m<dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[0m
+[00:00:04.530,000] [0m<dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[0m
+[00:00:04.560,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[0m
+[00:00:04.560,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[0m
+[00:00:05.050,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[0m
+[00:00:05.050,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[0m
+[00:00:05.320,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[0m
+[00:00:05.320,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[0m
+[00:00:06.040,000] [0m<dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[0m
+[00:00:06.040,000] [0m<dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[0m
+[00:00:06.060,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[0m
+[00:00:06.060,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[0m
+[00:00:06.080,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[0m
+[00:00:06.080,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[0m
+[00:00:06.840,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[0m
+[00:00:06.840,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[0m
+[00:00:07.070,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[0m
+[00:00:07.070,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[0m
+[00:00:07.550,000] [0m<dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[0m
+[00:00:07.550,000] [0m<dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[0m
+[00:00:07.600,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[0m
+[00:00:07.600,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[0m
+[00:00:08.080,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[0m
+[00:00:08.080,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[0m
+[00:00:08.360,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[0m
+[00:00:08.360,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[0m
+[00:00:09.060,000] [0m<dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[0m
+[00:00:09.060,000] [0m<dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[0m
+[00:00:09.090,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[0m
+[00:00:09.090,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[0m
+[00:00:09.120,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[0m
+[00:00:09.120,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[0m
+[00:00:09.880,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[0m
+[00:00:09.880,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[0m
+[00:00:10.100,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[0m
+[00:00:10.100,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[0m
+[00:00:10.570,000] [0m<dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[0m
+[00:00:10.570,000] [0m<dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[0m
+[00:00:10.640,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[0m
+[00:00:10.640,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[0m
+[00:00:11.110,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[0m
+[00:00:11.110,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[0m
+[00:00:11.400,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[0m
+[00:00:11.400,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[0m
+[00:00:12.080,000] [0m<dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[0m
+[00:00:12.080,000] [0m<dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[0m
+[00:00:12.120,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[0m
+[00:00:12.120,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[0m
+[00:00:12.160,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[0m
+[00:00:12.160,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[0m
+[00:00:12.920,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[0m
+[00:00:12.920,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[0m
+[00:00:13.130,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[0m
+[00:00:13.130,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[0m
+[00:00:13.590,000] [0m<dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[0m
+[00:00:13.590,000] [0m<dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[0m
+[00:00:13.680,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[0m
+[00:00:13.680,000] [0m<dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[0m
+[00:00:14.140,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[0m
+[00:00:14.140,000] [0m<dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[0m
+
+Stopped at 14.430s

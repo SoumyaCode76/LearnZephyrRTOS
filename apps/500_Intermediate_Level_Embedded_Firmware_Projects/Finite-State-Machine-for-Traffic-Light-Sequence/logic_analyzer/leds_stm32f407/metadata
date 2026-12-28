@@ -1,0 +1,25 @@
+[global]
+sigrok version=0.5.2
+
+[device 1]
+capturefile=logic-1
+total probes=16
+samplerate=20 kHz
+total analog=0
+probe1=LD6 (PD15)
+probe2=LD5 (PD14)
+probe3=LD3 (PD13)
+probe4=LD4 (PD12)
+probe5=D4
+probe6=D5
+probe7=D6
+probe8=D7
+probe9=D8
+probe10=D9
+probe11=D10
+probe12=D11
+probe13=D12
+probe14=D13
+probe15=D14
+probe16=D15
+unitsize=2

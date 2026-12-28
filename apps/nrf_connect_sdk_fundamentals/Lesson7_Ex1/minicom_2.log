@@ -1,0 +1,871 @@
+qcãsÆíc!rc/e‚æã[00:01:53.022,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+
+[00:01:53.022,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+
+[00:01:53.280,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+
+[00:01:53.280,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+
+[00:01:54.015,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+
+[00:01:54.015,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+
+[00:01:54.023,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+
+[00:01:54.023,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+
+[00:01:54.030,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+
+[00:01:54.030,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+
+[00:01:54.780,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+
+[00:01:54.780,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+
+[00:01:55.023,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+
+[00:01:55.023,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+
+[00:01:55.515,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+
+[00:01:55.515,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+
+[00:01:55.531,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+
+[00:01:55.531,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+
+îãkãaÂ½Êÿ;ïa¯!)ş*** Booting Zephyr OS build 4.5.99 ***
+[2026-12-05 12:32:45] [00:00:00.000,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:32:45] 
+[2026-12-05 12:32:45] [00:00:00.000,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:32:45] 
+[2026-12-05 12:32:45] [00:00:00.000,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:32:45] 
+[2026-12-05 12:32:47] [00:00:00.750,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:32:47] 
+[2026-12-05 12:32:47] [00:00:00.750,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:32:47] 
+[2026-12-05 12:32:47] [00:00:01.000,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:32:47] 
+[2026-12-05 12:32:47] [00:00:01.000,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:32:47] 
+[2026-12-05 12:32:47] [00:00:01.500,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:32:47] 
+[2026-12-05 12:32:47] [00:00:01.500,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:32:47] 
+[2026-12-05 12:32:47] [00:00:01.500,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:32:47] 
+[2026-12-05 12:32:47] [00:00:01.500,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:32:47] 
+[2026-12-05 12:32:48] [00:00:02.000,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:32:48] 
+[2026-12-05 12:32:48] [00:00:02.000,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:32:48] 
+[2026-12-05 12:32:48] [00:00:02.250,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:32:48] 
+[2026-12-05 12:32:48] [00:00:02.250,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:32:48] 
+[2026-12-05 12:32:48] [00:00:03.000,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:32:48] 
+[2026-12-05 12:32:48] [00:00:03.000,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:32:48] 
+[2026-12-05 12:32:48] [00:00:03.000,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:32:48] 
+[2026-12-05 12:32:48] [00:00:03.000,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:32:48] 
+[2026-12-05 12:32:48] [00:00:03.001,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:32:48] 
+[2026-12-05 12:32:48] [00:00:03.001,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:32:48] 
+[2026-12-05 12:32:50] [00:00:03.751,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:32:50] 
+[2026-12-05 12:32:50] [00:00:03.751,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:32:50] 
+[2026-12-05 12:32:50] [00:00:04.001,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:32:50] 
+[2026-12-05 12:32:50] [00:00:04.001,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:32:50] 
+[2026-12-05 12:32:50] [00:00:04.500,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:32:50] 
+[2026-12-05 12:32:50] [00:00:04.500,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:32:50] 
+[2026-12-05 12:32:50] [00:00:04.501,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:32:50] 
+[2026-12-05 12:32:50] [00:00:04.501,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:32:50] 
+[2026-12-05 12:32:51] [00:00:05.001,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:32:51] 
+[2026-12-05 12:32:51] [00:00:05.001,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:32:51] 
+[2026-12-05 12:32:51] [00:00:05.251,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:32:51] 
+[2026-12-05 12:32:51] [00:00:05.251,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:32:51] 
+[2026-12-05 12:32:51] [00:00:06.000,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:32:51] 
+[2026-12-05 12:32:51] [00:00:06.000,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:32:51] 
+[2026-12-05 12:32:51] [00:00:06.001,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:32:51] 
+[2026-12-05 12:32:51] [00:00:06.001,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:32:51] 
+[2026-12-05 12:32:51] [00:00:06.001,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:32:51] 
+[2026-12-05 12:32:51] [00:00:06.001,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:32:51] 
+[2026-12-05 12:32:53] [00:00:06.752,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:32:53] 
+[2026-12-05 12:32:53] [00:00:06.752,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:32:53] 
+[2026-12-05 12:32:53] [00:00:07.001,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:32:53] 
+[2026-12-05 12:32:53] [00:00:07.001,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:32:53] 
+[2026-12-05 12:32:53] [00:00:07.501,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:32:53] 
+[2026-12-05 12:32:53] [00:00:07.501,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:32:53] 
+[2026-12-05 12:32:53] [00:00:07.502,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:32:53] 
+[2026-12-05 12:32:53] [00:00:07.502,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:32:53] 
+[2026-12-05 12:32:54] [00:00:08.001,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:32:54] 
+[2026-12-05 12:32:54] [00:00:08.001,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:32:54] 
+[2026-12-05 12:32:54] [00:00:08.252,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:32:54] 
+[2026-12-05 12:32:54] [00:00:08.252,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:32:54] 
+[2026-12-05 12:32:54] [00:00:09.001,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:32:54] 
+[2026-12-05 12:32:54] [00:00:09.001,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:32:54] 
+[2026-12-05 12:32:54] [00:00:09.002,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:32:54] 
+[2026-12-05 12:32:54] [00:00:09.002,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:32:54] 
+[2026-12-05 12:32:54] [00:00:09.002,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:32:54] 
+[2026-12-05 12:32:54] [00:00:09.002,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:32:54] 
+[2026-12-05 12:32:56] [00:00:09.752,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:32:56] 
+[2026-12-05 12:32:56] [00:00:09.752,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:32:56] 
+[2026-12-05 12:32:56] [00:00:10.002,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:32:56] 
+[2026-12-05 12:32:56] [00:00:10.002,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:32:56] 
+[2026-12-05 12:32:56] [00:00:10.501,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:32:56] 
+[2026-12-05 12:32:56] [00:00:10.501,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:32:56] 
+[2026-12-05 12:32:56] [00:00:10.503,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:32:56] 
+[2026-12-05 12:32:56] [00:00:10.503,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:32:56] 
+[2026-12-05 12:32:57] [00:00:11.002,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:32:57] 
+[2026-12-05 12:32:57] [00:00:11.002,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:32:57] 
+[2026-12-05 12:32:57] [00:00:11.253,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:32:57] 
+[2026-12-05 12:32:57] [00:00:11.253,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:32:57] 
+[2026-12-05 12:32:57] [00:00:12.001,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:32:57] 
+[2026-12-05 12:32:57] [00:00:12.001,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:32:57] 
+[2026-12-05 12:32:57] [00:00:12.002,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:32:57] 
+[2026-12-05 12:32:57] [00:00:12.002,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:32:57] 
+[2026-12-05 12:32:57] [00:00:12.003,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:32:57] 
+[2026-12-05 12:32:57] [00:00:12.003,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:32:57] 
+[2026-12-05 12:32:59] [00:00:12.753,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:32:59] 
+[2026-12-05 12:32:59] [00:00:12.753,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:32:59] 
+[2026-12-05 12:32:59] [00:00:13.002,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:32:59] 
+[2026-12-05 12:32:59] [00:00:13.002,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:32:59] 
+[2026-12-05 12:32:59] [00:00:13.501,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:32:59] 
+[2026-12-05 12:32:59] [00:00:13.501,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:32:59] 
+[2026-12-05 12:32:59] [00:00:13.503,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:32:59] 
+[2026-12-05 12:32:59] [00:00:13.503,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:32:59] 
+[2026-12-05 12:33:00] [00:00:14.003,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:00] 
+[2026-12-05 12:33:00] [00:00:14.003,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:00] 
+[2026-12-05 12:33:00] [00:00:14.254,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:00] 
+[2026-12-05 12:33:00] [00:00:14.254,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:00] 
+[2026-12-05 12:33:00] [00:00:15.002,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:00] 
+[2026-12-05 12:33:00] [00:00:15.002,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:00] 
+[2026-12-05 12:33:00] [00:00:15.003,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:00] 
+[2026-12-05 12:33:00] [00:00:15.003,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:00] 
+[2026-12-05 12:33:00] [00:00:15.004,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:00] 
+[2026-12-05 12:33:00] [00:00:15.004,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:00] 
+[2026-12-05 12:33:02] [00:00:15.754,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:02] 
+[2026-12-05 12:33:02] [00:00:15.754,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:02] 
+[2026-12-05 12:33:02] [00:00:16.003,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:02] 
+[2026-12-05 12:33:02] [00:00:16.003,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:02] 
+[2026-12-05 12:33:02] [00:00:16.502,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:02] 
+[2026-12-05 12:33:02] [00:00:16.502,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:02] 
+[2026-12-05 12:33:02] [00:00:16.504,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:02] 
+[2026-12-05 12:33:02] [00:00:16.504,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:02] 
+[2026-12-05 12:33:03] [00:00:17.003,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:03] 
+[2026-12-05 12:33:03] [00:00:17.003,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:03] 
+[2026-12-05 12:33:03] [00:00:17.254,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:03] 
+[2026-12-05 12:33:03] [00:00:17.254,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:03] 
+[2026-12-05 12:33:03] [00:00:18.002,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:03] 
+[2026-12-05 12:33:03] [00:00:18.002,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:03] 
+[2026-12-05 12:33:03] [00:00:18.003,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:03] 
+[2026-12-05 12:33:03] [00:00:18.003,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:03] 
+[2026-12-05 12:33:03] [00:00:18.005,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:03] 
+[2026-12-05 12:33:03] [00:00:18.005,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:03] 
+[2026-12-05 12:33:05] [00:00:18.755,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:05] 
+[2026-12-05 12:33:05] [00:00:18.755,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:05] 
+[2026-12-05 12:33:05] [00:00:19.004,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:05] 
+[2026-12-05 12:33:05] [00:00:19.004,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:05] 
+[2026-12-05 12:33:05] [00:00:19.502,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:05] 
+[2026-12-05 12:33:05] [00:00:19.502,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:05] 
+[2026-12-05 12:33:05] [00:00:19.505,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:05] 
+[2026-12-05 12:33:05] [00:00:19.505,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:05] 
+[2026-12-05 12:33:06] [00:00:20.004,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:06] 
+[2026-12-05 12:33:06] [00:00:20.004,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:06] 
+[2026-12-05 12:33:06] [00:00:20.255,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:06] 
+[2026-12-05 12:33:06] [00:00:20.255,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:06] 
+[2026-12-05 12:33:06] [00:00:21.002,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:06] 
+[2026-12-05 12:33:06] [00:00:21.002,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:06] 
+[2026-12-05 12:33:06] [00:00:21.004,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:06] 
+[2026-12-05 12:33:06] [00:00:21.004,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:06] 
+[2026-12-05 12:33:06] [00:00:21.005,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:06] 
+[2026-12-05 12:33:06] [00:00:21.005,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:06] 
+[2026-12-05 12:33:08] [00:00:21.756,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:08] 
+[2026-12-05 12:33:08] [00:00:21.756,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:08] 
+[2026-12-05 12:33:08] [00:00:22.004,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:08] 
+[2026-12-05 12:33:08] [00:00:22.004,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:08] 
+[2026-12-05 12:33:08] [00:00:22.503,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:08] 
+[2026-12-05 12:33:08] [00:00:22.503,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:08] 
+[2026-12-05 12:33:08] [00:00:22.506,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:08] 
+[2026-12-05 12:33:08] [00:00:22.506,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:08] 
+[2026-12-05 12:33:09] [00:00:23.004,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:09] 
+[2026-12-05 12:33:09] [00:00:23.004,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:09] 
+[2026-12-05 12:33:09] [00:00:23.256,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:09] 
+[2026-12-05 12:33:09] [00:00:23.256,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:09] 
+[2026-12-05 12:33:09] [00:00:24.003,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:09] 
+[2026-12-05 12:33:09] [00:00:24.003,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:09] 
+[2026-12-05 12:33:09] [00:00:24.005,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:09] 
+[2026-12-05 12:33:09] [00:00:24.005,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:09] 
+[2026-12-05 12:33:09] [00:00:24.006,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:09] 
+[2026-12-05 12:33:09] [00:00:24.006,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:09] 
+[2026-12-05 12:33:11] [00:00:24.756,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:11] 
+[2026-12-05 12:33:11] [00:00:24.756,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:11] 
+[2026-12-05 12:33:11] [00:00:25.005,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:11] 
+[2026-12-05 12:33:11] [00:00:25.005,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:11] 
+[2026-12-05 12:33:11] [00:00:25.503,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:11] 
+[2026-12-05 12:33:11] [00:00:25.503,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:11] 
+[2026-12-05 12:33:11] [00:00:25.507,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:11] 
+[2026-12-05 12:33:11] [00:00:25.507,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:11] 
+[2026-12-05 12:33:12] [00:00:26.005,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:12] 
+[2026-12-05 12:33:12] [00:00:26.005,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:12] 
+[2026-12-05 12:33:12] [00:00:26.257,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:12] 
+[2026-12-05 12:33:12] [00:00:26.257,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:12] 
+[2026-12-05 12:33:12] [00:00:27.003,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:12] 
+[2026-12-05 12:33:12] [00:00:27.003,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:12] 
+[2026-12-05 12:33:12] [00:00:27.005,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:12] 
+[2026-12-05 12:33:12] [00:00:27.005,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:12] 
+[2026-12-05 12:33:12] [00:00:27.007,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:12] 
+[2026-12-05 12:33:12] [00:00:27.007,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:12] 
+[2026-12-05 12:33:14] [00:00:27.757,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:14] 
+[2026-12-05 12:33:14] [00:00:27.757,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:14] 
+[2026-12-05 12:33:14] [00:00:28.005,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:14] 
+[2026-12-05 12:33:14] [00:00:28.005,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:14] 
+[2026-12-05 12:33:14] [00:00:28.503,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:14] 
+[2026-12-05 12:33:14] [00:00:28.503,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:14] 
+[2026-12-05 12:33:14] [00:00:28.507,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:14] 
+[2026-12-05 12:33:14] [00:00:28.507,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:14] 
+[2026-12-05 12:33:15] [00:00:29.006,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:15] 
+[2026-12-05 12:33:15] [00:00:29.006,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:15] 
+[2026-12-05 12:33:15] [00:00:29.258,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:15] 
+[2026-12-05 12:33:15] [00:00:29.258,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:15] 
+[2026-12-05 12:33:15] [00:00:30.004,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:15] 
+[2026-12-05 12:33:15] [00:00:30.004,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:15] 
+[2026-12-05 12:33:15] [00:00:30.006,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:15] 
+[2026-12-05 12:33:15] [00:00:30.006,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:15] 
+[2026-12-05 12:33:15] [00:00:30.008,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:15] 
+[2026-12-05 12:33:15] [00:00:30.008,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:15] 
+[2026-12-05 12:33:17] [00:00:30.758,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:17] 
+[2026-12-05 12:33:17] [00:00:30.758,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:17] 
+[2026-12-05 12:33:17] [00:00:31.006,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:17] 
+[2026-12-05 12:33:17] [00:00:31.006,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:17] 
+[2026-12-05 12:33:17] [00:00:31.504,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:17] 
+[2026-12-05 12:33:17] [00:00:31.504,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:17] 
+[2026-12-05 12:33:17] [00:00:31.508,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:17] 
+[2026-12-05 12:33:17] [00:00:31.508,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:17] 
+[2026-12-05 12:33:18] [00:00:32.006,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:18] 
+[2026-12-05 12:33:18] [00:00:32.006,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:18] 
+[2026-12-05 12:33:18] [00:00:32.258,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:18] 
+[2026-12-05 12:33:18] [00:00:32.258,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:18] 
+[2026-12-05 12:33:18] [00:00:33.004,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:18] 
+[2026-12-05 12:33:18] [00:00:33.004,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:18] 
+[2026-12-05 12:33:18] [00:00:33.006,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:18] 
+[2026-12-05 12:33:18] [00:00:33.006,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:18] 
+[2026-12-05 12:33:18] [00:00:33.009,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:18] 
+[2026-12-05 12:33:18] [00:00:33.009,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:18] 
+[2026-12-05 12:33:20] [00:00:33.759,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:20] 
+[2026-12-05 12:33:20] [00:00:33.759,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:20] 
+[2026-12-05 12:33:20] [00:00:34.007,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:20] 
+[2026-12-05 12:33:20] [00:00:34.007,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:20] 
+[2026-12-05 12:33:20] [00:00:34.504,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:20] 
+[2026-12-05 12:33:20] [00:00:34.504,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:20] 
+[2026-12-05 12:33:20] [00:00:34.509,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:20] 
+[2026-12-05 12:33:20] [00:00:34.509,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:20] 
+[2026-12-05 12:33:21] [00:00:35.007,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:21] 
+[2026-12-05 12:33:21] [00:00:35.007,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:21] 
+[2026-12-05 12:33:21] [00:00:35.259,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:21] 
+[2026-12-05 12:33:21] [00:00:35.259,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:21] 
+[2026-12-05 12:33:21] [00:00:36.004,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:21] 
+[2026-12-05 12:33:21] [00:00:36.004,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:21] 
+[2026-12-05 12:33:21] [00:00:36.007,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:21] 
+[2026-12-05 12:33:21] [00:00:36.007,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:21] 
+[2026-12-05 12:33:21] [00:00:36.009,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:21] 
+[2026-12-05 12:33:21] [00:00:36.009,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:21] 
+[2026-12-05 12:33:23] [00:00:36.760,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:23] 
+[2026-12-05 12:33:23] [00:00:36.760,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:23] 
+[2026-12-05 12:33:23] [00:00:37.007,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:23] 
+[2026-12-05 12:33:23] [00:00:37.007,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:23] 
+[2026-12-05 12:33:23] [00:00:37.505,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:23] 
+[2026-12-05 12:33:23] [00:00:37.505,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:23] 
+[2026-12-05 12:33:23] [00:00:37.510,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:23] 
+[2026-12-05 12:33:23] [00:00:37.510,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:23] 
+[2026-12-05 12:33:24] [00:00:38.007,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:24] 
+[2026-12-05 12:33:24] [00:00:38.007,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:24] 
+[2026-12-05 12:33:24] [00:00:38.260,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:24] 
+[2026-12-05 12:33:24] [00:00:38.260,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:24] 
+[2026-12-05 12:33:24] [00:00:39.005,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:24] 
+[2026-12-05 12:33:24] [00:00:39.005,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:24] 
+[2026-12-05 12:33:24] [00:00:39.008,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:24] 
+[2026-12-05 12:33:24] [00:00:39.008,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:24] 
+[2026-12-05 12:33:24] [00:00:39.010,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:24] 
+[2026-12-05 12:33:24] [00:00:39.010,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:24] 
+[2026-12-05 12:33:26] [00:00:39.760,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:26] 
+[2026-12-05 12:33:26] [00:00:39.760,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:26] 
+[2026-12-05 12:33:26] [00:00:40.008,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:26] 
+[2026-12-05 12:33:26] [00:00:40.008,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:26] 
+[2026-12-05 12:33:26] [00:00:40.505,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:26] 
+[2026-12-05 12:33:26] [00:00:40.505,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:26] 
+[2026-12-05 12:33:26] [00:00:40.511,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:26] 
+[2026-12-05 12:33:26] [00:00:40.511,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:26] 
+[2026-12-05 12:33:27] [00:00:41.008,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:27] 
+[2026-12-05 12:33:27] [00:00:41.008,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:27] 
+[2026-12-05 12:33:27] [00:00:41.261,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:27] 
+[2026-12-05 12:33:27] [00:00:41.261,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:27] 
+[2026-12-05 12:33:27] [00:00:42.005,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:27] 
+[2026-12-05 12:33:27] [00:00:42.005,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:27] 
+[2026-12-05 12:33:27] [00:00:42.008,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:27] 
+[2026-12-05 12:33:27] [00:00:42.008,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:27] 
+[2026-12-05 12:33:27] [00:00:42.011,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:27] 
+[2026-12-05 12:33:27] [00:00:42.011,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:27] 
+[2026-12-05 12:33:29] [00:00:42.761,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:29] 
+[2026-12-05 12:33:29] [00:00:42.761,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:29] 
+[2026-12-05 12:33:29] [00:00:43.008,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:29] 
+[2026-12-05 12:33:29] [00:00:43.008,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:29] 
+[2026-12-05 12:33:29] [00:00:43.505,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:29] 
+[2026-12-05 12:33:29] [00:00:43.505,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:29] 
+[2026-12-05 12:33:29] [00:00:43.511,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:29] 
+[2026-12-05 12:33:29] [00:00:43.511,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:29] 
+[2026-12-05 12:33:30] [00:00:44.009,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:30] 
+[2026-12-05 12:33:30] [00:00:44.009,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:30] 
+[2026-12-05 12:33:30] [00:00:44.262,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:30] 
+[2026-12-05 12:33:30] [00:00:44.262,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:30] 
+[2026-12-05 12:33:30] [00:00:45.006,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:30] 
+[2026-12-05 12:33:30] [00:00:45.006,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:30] 
+[2026-12-05 12:33:30] [00:00:45.009,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:30] 
+[2026-12-05 12:33:30] [00:00:45.009,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:30] 
+[2026-12-05 12:33:30] [00:00:45.012,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:30] 
+[2026-12-05 12:33:30] [00:00:45.012,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:30] 
+[2026-12-05 12:33:32] [00:00:45.762,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:32] 
+[2026-12-05 12:33:32] [00:00:45.762,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:32] 
+[2026-12-05 12:33:32] [00:00:46.009,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:32] 
+[2026-12-05 12:33:32] [00:00:46.009,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:32] 
+[2026-12-05 12:33:32] [00:00:46.506,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:32] 
+[2026-12-05 12:33:32] [00:00:46.506,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:32] 
+[2026-12-05 12:33:32] [00:00:46.512,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:32] 
+[2026-12-05 12:33:32] [00:00:46.512,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:32] 
+[2026-12-05 12:33:33] [00:00:47.009,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:33] 
+[2026-12-05 12:33:33] [00:00:47.009,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:33] 
+[2026-12-05 12:33:33] [00:00:47.262,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:33] 
+[2026-12-05 12:33:33] [00:00:47.262,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:33] 
+[2026-12-05 12:33:33] [00:00:48.006,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:33] 
+[2026-12-05 12:33:33] [00:00:48.006,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:33] 
+[2026-12-05 12:33:33] [00:00:48.009,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:33] 
+[2026-12-05 12:33:33] [00:00:48.009,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:33] 
+[2026-12-05 12:33:33] [00:00:48.013,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:33] 
+[2026-12-05 12:33:33] [00:00:48.013,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:33] 
+[2026-12-05 12:33:35] [00:00:48.763,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:35] 
+[2026-12-05 12:33:35] [00:00:48.763,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:35] 
+[2026-12-05 12:33:35] [00:00:49.010,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:35] 
+[2026-12-05 12:33:35] [00:00:49.010,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:35] 
+[2026-12-05 12:33:35] [00:00:49.506,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:35] 
+[2026-12-05 12:33:35] [00:00:49.506,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:35] 
+[2026-12-05 12:33:35] [00:00:49.513,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:35] 
+[2026-12-05 12:33:35] [00:00:49.513,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:35] 
+[2026-12-05 12:33:36] [00:00:50.010,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:36] 
+[2026-12-05 12:33:36] [00:00:50.010,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:36] 
+[2026-12-05 12:33:36] [00:00:50.263,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:36] 
+[2026-12-05 12:33:36] [00:00:50.263,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:36] 
+[2026-12-05 12:33:36] [00:00:51.006,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:36] 
+[2026-12-05 12:33:36] [00:00:51.006,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:36] 
+[2026-12-05 12:33:36] [00:00:51.010,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:36] 
+[2026-12-05 12:33:36] [00:00:51.010,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:36] 
+[2026-12-05 12:33:36] [00:00:51.013,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:36] 
+[2026-12-05 12:33:36] [00:00:51.013,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:36] 
+[2026-12-05 12:33:38] [00:00:51.764,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:38] 
+[2026-12-05 12:33:38] [00:00:51.764,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:38] 
+[2026-12-05 12:33:38] [00:00:52.010,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:38] 
+[2026-12-05 12:33:38] [00:00:52.010,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:38] 
+[2026-12-05 12:33:38] [00:00:52.507,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:38] 
+[2026-12-05 12:33:38] [00:00:52.507,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:38] 
+[2026-12-05 12:33:38] [00:00:52.514,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:38] 
+[2026-12-05 12:33:38] [00:00:52.514,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:38] 
+[2026-12-05 12:33:39] [00:00:53.010,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:39] 
+[2026-12-05 12:33:39] [00:00:53.010,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:39] 
+[2026-12-05 12:33:39] [00:00:53.264,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:39] 
+[2026-12-05 12:33:39] [00:00:53.264,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:39] 
+[2026-12-05 12:33:39] [00:00:54.007,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:39] 
+[2026-12-05 12:33:39] [00:00:54.007,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:39] 
+[2026-12-05 12:33:39] [00:00:54.011,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:39] 
+[2026-12-05 12:33:39] [00:00:54.011,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:39] 
+[2026-12-05 12:33:39] [00:00:54.014,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:39] 
+[2026-12-05 12:33:39] [00:00:54.014,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:39] 
+[2026-12-05 12:33:41] [00:00:54.764,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:41] 
+[2026-12-05 12:33:41] [00:00:54.764,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:41] 
+[2026-12-05 12:33:41] [00:00:55.011,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:41] 
+[2026-12-05 12:33:41] [00:00:55.011,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:41] 
+[2026-12-05 12:33:41] [00:00:55.507,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:41] 
+[2026-12-05 12:33:41] [00:00:55.507,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:41] 
+[2026-12-05 12:33:41] [00:00:55.515,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:41] 
+[2026-12-05 12:33:41] [00:00:55.515,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:41] 
+[2026-12-05 12:33:42] [00:00:56.011,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:42] 
+[2026-12-05 12:33:42] [00:00:56.011,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:42] 
+[2026-12-05 12:33:42] [00:00:56.265,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:42] 
+[2026-12-05 12:33:42] [00:00:56.265,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:42] 
+[2026-12-05 12:33:42] [00:00:57.007,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:42] 
+[2026-12-05 12:33:42] [00:00:57.007,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:42] 
+[2026-12-05 12:33:42] [00:00:57.011,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:42] 
+[2026-12-05 12:33:42] [00:00:57.011,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:42] 
+[2026-12-05 12:33:42] [00:00:57.015,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:42] 
+[2026-12-05 12:33:42] [00:00:57.015,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:42] 
+[2026-12-05 12:33:44] [00:00:57.765,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:44] 
+[2026-12-05 12:33:44] [00:00:57.765,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:44] 
+[2026-12-05 12:33:44] [00:00:58.011,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:44] 
+[2026-12-05 12:33:44] [00:00:58.011,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:44] 
+[2026-12-05 12:33:44] [00:00:58.507,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:44] 
+[2026-12-05 12:33:44] [00:00:58.507,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:44] 
+[2026-12-05 12:33:44] [00:00:58.515,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:44] 
+[2026-12-05 12:33:44] [00:00:58.515,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:44] 
+[2026-12-05 12:33:45] [00:00:59.012,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:45] 
+[2026-12-05 12:33:45] [00:00:59.012,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:45] 
+[2026-12-05 12:33:45] [00:00:59.266,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:45] 
+[2026-12-05 12:33:45] [00:00:59.266,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:45] 
+[2026-12-05 12:33:45] [00:01:00.008,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:45] 
+[2026-12-05 12:33:45] [00:01:00.008,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:45] 
+[2026-12-05 12:33:45] [00:01:00.012,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:45] 
+[2026-12-05 12:33:45] [00:01:00.012,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:45] 
+[2026-12-05 12:33:45] [00:01:00.016,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:45] 
+[2026-12-05 12:33:45] [00:01:00.016,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:45] 
+[2026-12-05 12:33:47] [00:01:00.766,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:47] 
+[2026-12-05 12:33:47] [00:01:00.766,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:47] 
+[2026-12-05 12:33:47] [00:01:01.012,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:47] 
+[2026-12-05 12:33:47] [00:01:01.012,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:47] 
+[2026-12-05 12:33:47] [00:01:01.508,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:47] 
+[2026-12-05 12:33:47] [00:01:01.508,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:47] 
+[2026-12-05 12:33:47] [00:01:01.516,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:47] 
+[2026-12-05 12:33:47] [00:01:01.516,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:47] 
+[2026-12-05 12:33:48] [00:01:02.012,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:48] 
+[2026-12-05 12:33:48] [00:01:02.012,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:48] 
+[2026-12-05 12:33:48] [00:01:02.266,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:48] 
+[2026-12-05 12:33:48] [00:01:02.266,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:48] 
+[2026-12-05 12:33:48] [00:01:03.008,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:48] 
+[2026-12-05 12:33:48] [00:01:03.008,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:48] 
+[2026-12-05 12:33:48] [00:01:03.012,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:48] 
+[2026-12-05 12:33:48] [00:01:03.012,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:48] 
+[2026-12-05 12:33:48] [00:01:03.017,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:48] 
+[2026-12-05 12:33:48] [00:01:03.017,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:48] 
+[2026-12-05 12:33:50] [00:01:03.767,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:50] 
+[2026-12-05 12:33:50] [00:01:03.767,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:50] 
+[2026-12-05 12:33:50] [00:01:04.013,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:50] 
+[2026-12-05 12:33:50] [00:01:04.013,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:50] 
+[2026-12-05 12:33:50] [00:01:04.508,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:50] 
+[2026-12-05 12:33:50] [00:01:04.508,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:50] 
+[2026-12-05 12:33:50] [00:01:04.517,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:50] 
+[2026-12-05 12:33:50] [00:01:04.517,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:50] 
+[2026-12-05 12:33:51] [00:01:05.013,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:51] 
+[2026-12-05 12:33:51] [00:01:05.013,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:51] 
+[2026-12-05 12:33:51] [00:01:05.267,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:51] 
+[2026-12-05 12:33:51] [00:01:05.267,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:51] 
+[2026-12-05 12:33:51] [00:01:06.008,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:51] 
+[2026-12-05 12:33:51] [00:01:06.008,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:51] 
+[2026-12-05 12:33:51] [00:01:06.013,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:51] 
+[2026-12-05 12:33:51] [00:01:06.013,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:51] 
+[2026-12-05 12:33:51] [00:01:06.017,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:51] 
+[2026-12-05 12:33:51] [00:01:06.017,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:51] 
+[2026-12-05 12:33:53] [00:01:06.768,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:53] 
+[2026-12-05 12:33:53] [00:01:06.768,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:53] 
+[2026-12-05 12:33:53] [00:01:07.013,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:53] 
+[2026-12-05 12:33:53] [00:01:07.013,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:53] 
+[2026-12-05 12:33:53] [00:01:07.509,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:53] 
+[2026-12-05 12:33:53] [00:01:07.509,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:53] 
+[2026-12-05 12:33:53] [00:01:07.518,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:53] 
+[2026-12-05 12:33:53] [00:01:07.518,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:53] 
+[2026-12-05 12:33:54] [00:01:08.013,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:54] 
+[2026-12-05 12:33:54] [00:01:08.013,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:54] 
+[2026-12-05 12:33:54] [00:01:08.268,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:54] 
+[2026-12-05 12:33:54] [00:01:08.268,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:54] 
+[2026-12-05 12:33:54] [00:01:09.009,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 ended
+[2026-12-05 12:33:54] 
+[2026-12-05 12:33:54] [00:01:09.009,000] <dbg> nordic_course_threads_1.thread0_handler_fcn: thread0 started
+[2026-12-05 12:33:54] 
+[2026-12-05 12:33:54] [00:01:09.014,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 ended
+[2026-12-05 12:33:54] 
+[2026-12-05 12:33:54] [00:01:09.014,000] <dbg> nordic_course_threads_1.thread1_handler_fcn: thread1 started
+[2026-12-05 12:33:54] 
+[2026-12-05 12:33:54] [00:01:09.018,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 ended
+[2026-12-05 12:33:54] 
+[2026-12-05 12:33:54] [00:01:09.018,000] <dbg> nordic_course_threads_1.thread2_handler_fcn: thread2 started
+[2026-12-05 12:33:54] 
